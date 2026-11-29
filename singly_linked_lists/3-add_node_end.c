@@ -31,4 +31,17 @@ list_t *add_node(list_t **head, const char *str)
     new_node->next = *head;
     *head = new_node;
 
+    if (*head == NULL)
+	{
+		*head = new_node;
+		return (new_node);
+	}
+
+    tmp->next = new_node;
+
+    tmp = *head;
+	while (tmp->next != NULL)
+		tmp = tmp->next;
+
+    return (new_node);
 }
