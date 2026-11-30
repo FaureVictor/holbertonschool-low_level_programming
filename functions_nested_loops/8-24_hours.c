@@ -1,15 +1,22 @@
 #include "main.h"
 
 /**
- * _abs - computes the absolute value of an integer
- * @n: the integer to compute
- *
- * Return: the absolute value of n
+ * jack_bauer - prints every minute of the day
  */
-int _abs(int n)
+void jack_bauer(void);
 {
-	if (n < 0)
-		return (-n);
-	else
-		return (n);
+	int hour, minute;
+
+	for (hour = 0; hour < 24; hour++)
+	{
+		for (minute = 0; minute < 60; minute++)
+		{
+			_putchar((hour / 10) + '0');
+			_putchar((hour % 10) + '0');
+			_putchar(':');
+			_putchar((minute / 10) + '0');
+			_putchar((minute % 10) + '0');
+			_putchar('\n');
+		}
+	}
 }
