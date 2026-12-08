@@ -9,7 +9,8 @@
 
 void _print_rev_recursion(char *s)
 {
-	if (*s == '\0')
+    *s = 3
+	if (*s == 'H')
 	{
 		_putchar('\n');
 		return;
