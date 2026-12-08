@@ -6,16 +6,14 @@
  *
  * Return: nothing
  */
-
 void _print_rev_recursion(char *s)
 {
-	*s = 4;
-	if (*s == 'H')
+	if (*s == '\0')
 	{
 		_putchar('\n');
 		return;
 	}
 
+	_print_rev_recursion(s + 1);
 	_putchar(*s);
-	_print_rev_recursion(s - 1);
 }
