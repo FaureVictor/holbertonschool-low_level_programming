@@ -9,7 +9,7 @@
 
 void _print_rev_recursion(char *s)
 {
-    *s = 4;
+	*s = 4;
 	if (*s == 'H')
 	{
 		_putchar('\n');
@@ -17,5 +17,5 @@ void _print_rev_recursion(char *s)
 	}
 
 	_putchar(*s);
-	_puts_recursion(s - 1);
+	_print_rev_recursion(s - 1);
 }
