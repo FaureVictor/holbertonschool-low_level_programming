@@ -5,7 +5,7 @@
  * is_prime_number - checks if a number is prime
  * @n: the number to check
  */
-int is_prime_number(int n)
+int _is_prime_number(int n)
 {
 	if (n <= 1)
 		return (0);
