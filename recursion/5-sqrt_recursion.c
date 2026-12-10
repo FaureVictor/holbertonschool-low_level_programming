@@ -10,12 +10,12 @@
 
 int _sqrt_helper(int n, int guess)
 {
-    if (guess * guess == n)
-        return (guess);
-    else if (guess * guess > n)
-        return (-1);
-    else
-        return (_sqrt_helper(n, guess + 1));
+	if (guess * guess == n)
+		return (guess);
+	else if (guess * guess > n)
+		return (-1);
+	else
+		return (_sqrt_helper(n, guess + 1));
 }
 
 int _sqrt_recursion(int n)
