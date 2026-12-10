@@ -4,6 +4,7 @@
 /**
  * pow_recursion - calculates the value of x raised to the power of y
  * @x: the base number
+ * @y: the power
  */
 int _pow_recursion(int x, int y)
 {
@@ -12,5 +13,5 @@ int _pow_recursion(int x, int y)
 	else if (y == 0)
 		return (1);
 	else
-		return (x * _pow_recursion(x, y - 1)); /** j'ai pas trop compris, on m'a expliquer */
+		return (x * _pow_recursion(x, y - 1)); 
 }
