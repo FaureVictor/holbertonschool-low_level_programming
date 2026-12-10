@@ -2,10 +2,10 @@
 #include <stdio.h>
 
 /**
- * sqrt_recursion - returns the natural square root of a number
- * @n: the number to calculate the square root of
- * @guess: the current guess for the square root
- * Return: the natural square root of n, or -1 if n does not have a natural square root
+ * _sqrt_helper - finds the natural square root by trying each number
+ * @n: the number to find the square root of
+ * @guess: the number to try
+ * Return: the square root of n, or -1 if there is none
  */
 
 int _sqrt_helper(int n, int guess)
@@ -16,4 +16,9 @@ int _sqrt_helper(int n, int guess)
         return (-1);
     else
         return (_sqrt_helper(n, guess + 1));
+}
+
+int _sqrt_recursion(int n)
+{
+	return (_sqrt_helper(n, 1));
 }
