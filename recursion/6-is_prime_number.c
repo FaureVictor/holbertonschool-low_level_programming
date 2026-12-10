@@ -14,5 +14,15 @@ int is_prime_number(int n)
 	else if (n % 2 == 0)
 		return (0);
 	else
-		return (is_prime_helper(n, 3 - 1))
+		return (is_prime_helper(n, 3 - 1));
+}
+
+int is_prime_helper(int n, int d)
+{
+	if (d * d > n)
+		return (1);
+	else if (n % d == 0)
+		return (0);
+	else
+		return (is_prime_helper(n, d + 2));
 }
