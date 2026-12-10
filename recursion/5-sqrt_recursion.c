@@ -7,7 +7,7 @@
  * Return: the natural square root of n, or -1 if n does not have a natural square root
  */
 
-int sqrt_helper(int n, int guess)
+int _sqrt_helper(int n, int guess)
 {
     if (guess * guess == n)
         return (guess);
