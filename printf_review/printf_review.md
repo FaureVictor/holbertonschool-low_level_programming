@@ -1,3 +1,4 @@
+> ici dan un premier temps j'ai donner le contexte à chat gpt en lui collant les consigne de la première tache du projet sur l'intranet
 # AI-Assisted Code Reviewer (printf)
 
 - Novice
